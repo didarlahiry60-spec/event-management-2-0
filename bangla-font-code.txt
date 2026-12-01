@@ -1,0 +1,32 @@
+========================================================================
+GOOGLE NOTO SANS BENGALI FONT SETUP (ফর এনি প্রজেক্ট)
+========================================================================
+
+১. HTML ফাইলে যুক্ত করার কোড (<head> ট্যাগের ভেতরে বসাবেন):
+------------------------------------------------------------------------
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+২. CSS ফাইলে ফন্ট সেট করার কোড (style.css এ বসাবেন):
+------------------------------------------------------------------------
+body {
+  font-family: 'Noto Sans Bengali', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-weight: 700;
+}
+
+
+৩. অথবা যদি সরাসরি CSS ফাইলে @import করতে চান (HTML এ কোনো লিংক ছাড়া):
+------------------------------------------------------------------------
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Noto Sans Bengali', sans-serif;
+}
+========================================================================

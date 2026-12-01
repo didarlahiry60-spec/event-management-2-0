@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noto Sans Bengali ফন্ট সেটআপ গাইড</title>
+  
+  <!-- ১. Google Fonts CDN লিঙ্ক (আপনার HTML ফাইলের <head> এ বসাবেন) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ২. CSS এ ফন্ট ব্যবহার করার নিয়ম */
+    :root {
+      --font-bengali: 'Noto Sans Bengali', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-numbers: 'Plus Jakarta Sans', 'Noto Sans Bengali', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: var(--font-bengali);
+      background: #f8faf8;
+      color: #103e31;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 36px 40px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e1ebe4;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-bengali);
+      color: #103e31;
+      margin-top: 0;
+      font-weight: 700;
+    }
+
+    pre {
+      background: #0e3025;
+      color: #fad995;
+      padding: 18px 20px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    code {
+      font-family: monospace;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e6f3eb;
+      color: #103e31;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .demo-box {
+      background: #f4f8f5;
+      border-left: 4px solid #103e31;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 24px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <span class="badge">Google Web Font Integration</span>
+    <h1>Noto Sans Bengali (নোটো সান্স বেঙ্গলি)</h1>
+    <p>যে কোনো ওয়েবসাইটে বা নতুন প্রজেক্টে এই প্রফেশনাল বাংলা ফন্টটি ব্যবহার করার সহজ ৩টি ধাপ:</p>
+
+    <hr style="border:0;border-top:1px solid #e5ece8;margin:24px 0">
+
+    <h3>ধাপ ১: HTML ফাইলের &lt;head&gt; ট্যাগে নিচের লিঙ্কটি বসান</h3>
+    <pre><code>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet"&gt;</code></pre>
+
+    <h3>ধাপ ২: আপনার CSS ফাইলে ফন্ট ফ্যামিলি ডিক্লেয়ার করুন</h3>
+    <pre><code>body {
+  font-family: 'Noto Sans Bengali', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.75;
+}</code></pre>
+
+    <h3>ধাপ ৩ (বিকল্প): CSS ফাইলের একদম শুরুতে @import করতে চাইলে</h3>
+    <pre><code>@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap');</code></pre>
+
+    <div class="demo-box">
+      <h3 style="margin-bottom:8px">নমুনা বাংলা টেক্সট:</h3>
+      <p style="margin:0">আস-সুন্নাহ ফাউন্ডেশন একটি অরাজনৈতিক, অলাভজনক ও জনকল্যাণমূলক প্রতিষ্ঠান। জ্ঞান থেকে কর্মে, কল্যাণের পথে।</p>
+    </div>
+  </div>
+
+</body>
+</html>

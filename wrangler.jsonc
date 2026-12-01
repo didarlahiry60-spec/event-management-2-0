@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "assunnah-event-platform",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-23",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "assunnah-events",
+      "database_id": "9a4f6118-e9f0-45d2-a728-453b5430a13b"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "UPLOADS",
+      "bucket_name": "assunnah-uploads"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "SESSIONS",
+      "id": "7c8e22d9-11ba-44f3-8b7c-978f11ad4ece"
+    }
+  ],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  }
+}
